@@ -25,7 +25,7 @@
 </main>
 <footer>Tienda de prueba</footer>
 <script>
-fetch('tienda.json').then(r=>r.json()).then(t=>{
+fetch('tienda.json').then(function(r){return r.json();}).then(function(t){
   document.getElementById('nombre').textContent=t.nombre;
   document.title=t.nombre;
   var l=document.getElementById('lista'); l.innerHTML='';
