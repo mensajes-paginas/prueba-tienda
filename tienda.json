@@ -2,15 +2,7 @@
   "nombre": "Abarrotes Doña Mary",
   "plantilla": "abarrotes",
   "productos": [
-    {
-      "nombre": "Café molido 1 kg",
-      "precio": 185.0,
-      "moneda": "MXN"
-    },
-    {
-      "nombre": "Azúcar 1 kg",
-      "precio": 32.0,
-      "moneda": "MXN"
-    }
+    { "nombre": "Café molido 1 kg", "precio": 185.0, "moneda": "MXN" },
+    { "nombre": "Azúcar 1 kg", "precio": 32.0, "moneda": "MXN" }
   ]
 }
